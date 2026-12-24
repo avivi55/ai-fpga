@@ -46,7 +46,7 @@ wave:
 	@echo "Chronogramme généré : sim/wave.ghw"
 
 test-wb:
-	@ghdl -a -g {{VHDL_PRE_FLAGS}} "../vhdl/sync_fifo.vhd" "../vhdl/vec_mac_unit.vhd" "../vhdl/dma_reader.vhd" "../vhdl/accel_wishbone.vhd"
+	@ghdl -a -g {{VHDL_PRE_FLAGS}} "../vhdl/vec_mac_unit.vhd" "../vhdl/accel_wishbone.vhd"
 	@export LD_PRELOAD="{{LIBPYTHON}}"; \
 	 export LIBPYTHON_LOC="{{LIBPYTHON}}"; \
 	 export PYGPI_PYTHON_BIN="{{PYGPI_BIN}}"; \
